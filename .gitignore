@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+demo/data/
+results/*.json
+!results/globem_rescored_leaderboard.csv
